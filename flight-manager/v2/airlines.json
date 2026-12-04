@@ -21,7 +21,7 @@
     },
     {
         "iata": "1F",
-        "name": "Forward Air"
+        "name": "INFINI Travel Information"
     },
     {
         "iata": "1I",
@@ -84,7 +84,7 @@
     {
         "iata": "2N",
         "icao": "XLE",
-        "name": "NG Eagle Limited dba NG Eagle Limited"
+        "name": "NG Eagle"
     },
     {
         "iata": "2O",
@@ -224,8 +224,8 @@
     },
     {
         "iata": "Z3",
-        "icao": "TNR",
-        "name": "Tanana Air Service"
+        "icao": "AEB",
+        "name": "Avion Express Brasil"
     },
     {
         "iata": "4E",
@@ -862,8 +862,7 @@
     },
     {
         "iata": "ZJ",
-        "icao": "ARC",
-        "name": "Air Routing International"
+        "name": "ARINC Direct"
     },
     {
         "iata": "AS",
@@ -956,8 +955,8 @@
     },
     {
         "iata": "BD",
-        "icao": "BYC",
-        "name": "Cambodia Bayon Airlines"
+        "icao": "BGN",
+        "name": "Budget Lines"
     },
     {
         "iata": "BA",
@@ -1364,8 +1363,8 @@
     },
     {
         "iata": "DC",
-        "icao": "BRX",
-        "name": "Braathens Regional"
+        "icao": "OLO",
+        "name": "Volo Airways"
     },
     {
         "iata": "DD",
@@ -1523,8 +1522,8 @@
     },
     {
         "iata": "L8",
-        "icao": "EKG",
-        "name": "Afric Aviation"
+        "icao": "TON",
+        "name": "Lulutai Airlines"
     },
     {
         "iata": "EL",
@@ -2046,8 +2045,7 @@
     },
     {
         "iata": "I5",
-        "icao": "CMM",
-        "name": "Societe Nouvelle Air Mali"
+        "name": "Ibex Air Charter"
     },
     {
         "iata": "I8",
@@ -2171,7 +2169,7 @@
     },
     {
         "iata": "J1",
-        "name": "One Jet"
+        "name": "Verteil Technologies"
     },
     {
         "iata": "J2",
@@ -2925,8 +2923,8 @@
     },
     {
         "iata": "NA",
-        "icao": "NSS",
-        "name": "Nesma Airlines"
+        "icao": "BGL",
+        "name": "Binani Air"
     },
     {
         "iata": "NB",
@@ -3183,7 +3181,7 @@
     },
     {
         "iata": "P1",
-        "name": "Public Charters"
+        "name": "Aeroprime Services"
     },
     {
         "iata": "P2",
@@ -3282,8 +3280,7 @@
     },
     {
         "iata": "PL",
-        "icao": "SOA",
-        "name": "Southern Air Charter"
+        "name": "Amazone Airlines"
     },
     {
         "iata": "PM",
@@ -3312,8 +3309,7 @@
     },
     {
         "iata": "6F",
-        "icao": "PRW",
-        "name": "Primera Air Nordic"
+        "name": "Fox Aircraft"
     },
     {
         "iata": "PS",
@@ -3377,8 +3373,8 @@
     },
     {
         "iata": "Q7",
-        "icao": "SBM",
-        "name": "SkyBahamas"
+        "icao": "DHA",
+        "name": "DHL Air Austria"
     },
     {
         "iata": "Q8",
@@ -3887,8 +3883,8 @@
     },
     {
         "iata": "MT",
-        "icao": "MTL",
-        "name": "RAF-Avia"
+        "icao": "MMO",
+        "name": "Malta MedAir"
     },
     {
         "iata": "TD",
@@ -4012,8 +4008,8 @@
     },
     {
         "iata": "TT",
-        "icao": "BIX",
-        "name": "Braathens International Airways"
+        "icao": "TNZ",
+        "name": "Texel Air"
     },
     {
         "iata": "IT",
@@ -4127,8 +4123,7 @@
     },
     {
         "iata": "UH",
-        "icao": "UJX",
-        "name": "Atlasjet Ukraine"
+        "name": "Uzbekistan Helicopters"
     },
     {
         "iata": "UK",
@@ -4271,8 +4266,7 @@
     },
     {
         "iata": "V6",
-        "icao": "VIL",
-        "name": "VI Airlink"
+        "name": "Serve Air"
     },
     {
         "iata": "VJ",
@@ -4386,8 +4380,7 @@
     },
     {
         "iata": "W7",
-        "icao": "WLB",
-        "name": "Wings of Lebanon"
+        "name": "Nealco Air Charter Services"
     },
     {
         "iata": "W8",
@@ -4580,8 +4573,8 @@
     },
     {
         "iata": "XU",
-        "icao": "AXK",
-        "name": "African Express Airways"
+        "icao": "XUM",
+        "name": "Sum Air"
     },
     {
         "iata": "XW",
@@ -5093,8 +5086,8 @@
     },
     {
         "iata": "ZS",
-        "icao": "HZS",
-        "name": "Aviation Horizons"
+        "icao": "SOP",
+        "name": "Solinair"
     },
     {
         "iata": "2C",
@@ -5168,13 +5161,12 @@
     },
     {
         "iata": "4Q",
-        "icao": "SFW",
-        "name": "Safi Airways"
+        "name": "TCS"
     },
     {
         "iata": "6W",
-        "icao": "SOV",
-        "name": "Saratov Airlines"
+        "icao": "WCG",
+        "name": "Warsaw Cargo"
     },
     {
         "iata": "7H",
@@ -5213,13 +5205,11 @@
     },
     {
         "iata": "BE",
-        "icao": "BEE",
-        "name": "Flybe"
+        "name": "Brightline"
     },
     {
         "iata": "Z9",
-        "icao": "MYM",
-        "name": "MYAirline"
+        "name": "Polaris Airlines"
     },
     {
         "iata": "FE",
@@ -5273,8 +5263,7 @@
     },
     {
         "iata": "SW",
-        "icao": "NMB",
-        "name": "Air Namibia"
+        "name": "Swiss Airtainer"
     },
     {
         "iata": "WG",
@@ -5318,8 +5307,7 @@
     },
     {
         "iata": "YB",
-        "icao": "BRJ",
-        "name": "Bora Jet"
+        "name": "Harbour Air"
     },
     {
         "iata": "YM",
@@ -5333,8 +5321,8 @@
     },
     {
         "iata": "Z6",
-        "icao": "UDN",
-        "name": "Dniproavia"
+        "icao": "SDF",
+        "name": "Sunrise Airways"
     },
     {
         "iata": "Z8",
