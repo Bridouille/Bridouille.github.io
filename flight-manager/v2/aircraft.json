@@ -71,10 +71,10 @@
             "Bombardier designed it as the CSeries. It became an Airbus in 2018."
         ],
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a220-100-57bb0aaf.jpg",
-            "author": "Alexandre Gouger",
-            "license": "CC BY-SA 3.0",
-            "page": "https://commons.wikimedia.org/wiki/File:CS100-FTV1-TO.jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a220-100-059f30e1.jpg",
+            "author": "Kambui",
+            "license": "CC BY 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Bombardier_Bombardier_CSeries_CS100_(BD-500-1A10)_C-FFCO_(26059670202).jpg"
         }
     },
     {
@@ -98,10 +98,10 @@
         ],
         "family_comparison": "The longest member of the A220 family, 3.7 m longer than the A220-100.",
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a220-300-ba621a2d.jpg",
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a220-300-31a49261.jpg",
             "author": "Steve Lynes from Sandshurst, United Kingdom",
             "license": "CC BY 2.0",
-            "page": "https://commons.wikimedia.org/wiki/File:EGLF_-_Airbus_A220-300_-_C-FFDO_(30191481388).jpg"
+            "page": "https://commons.wikimedia.org/wiki/File:EGLF_-_Airbus_A220-300_-_C-FFDO_(42631601965).jpg"
         }
     },
     {
@@ -125,10 +125,10 @@
         ],
         "family_comparison": "The shortest member of the A320 family, 6.1 m shorter than the A320.",
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a318-669ca0b6.jpg",
-            "author": "Aero Icarus from Zürich, Switzerland",
-            "license": "CC BY-SA 2.0",
-            "page": "https://commons.wikimedia.org/wiki/File:Air_France_Airbus_A318-111;_F-GUGI@FRA;06.07.2011_603gt_(5915187832).jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a318-d74fbce4.jpg",
+            "author": "Clive R Martin from Addlestone Surrey, England",
+            "license": "CC BY-SA 4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:F-WWIB_(27181771668).jpg"
         }
     },
     {
@@ -152,10 +152,10 @@
         ],
         "family_comparison": "It's 3.7 m shorter than the A320.",
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a319-6d012eb2.jpg",
-            "author": "Anna Zvereva from Tallinn, Estonia",
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a319-70b56ebf.jpg",
+            "author": "Laurent ERRERA from L'Union, France",
             "license": "CC BY-SA 2.0",
-            "page": "https://commons.wikimedia.org/wiki/File:Austrian_Airlines,_OE-LDB,_Airbus_A319-112_(44341899432).jpg"
+            "page": "https://commons.wikimedia.org/wiki/File:DSC_4733-D-AVWC_-_MSN_5327_(10331023035).jpg"
         }
     },
     {
@@ -256,10 +256,10 @@
         ],
         "family_comparison": "The longest member of the A320 family, 6.9 m longer than the A320.",
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a321-acd37dea.jpg",
-            "author": "Ken Fielding",
-            "license": "CC BY-SA 3.0",
-            "page": "https://commons.wikimedia.org/wiki/File:D-AZAK(5295)_A321-211S_Airbus_Industrie_TLS_23SEP13_(9903917456).jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a321-cf393886.jpg",
+            "author": "Laurent ERRERA from L'Union, France",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:DSC_5443-D-AZAK_-_MSN_5295_(10299342473).jpg"
         }
     },
     {
@@ -333,10 +333,10 @@
             "Airbus designed it alongside the four-engined A340. The two share the same wing and cockpit."
         ],
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a330-300-e2dc5c1e.jpg",
-            "author": "Acroterion",
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a330-300-4996e73f.jpg",
+            "author": "Clive R Martin from Addlestone Surrey, England",
             "license": "CC BY-SA 4.0",
-            "page": "https://commons.wikimedia.org/wiki/File:Swiss_Airbus_A330-300_HB-JHM_IAD_VA1.jpg"
+            "page": "https://commons.wikimedia.org/wiki/File:F-WWKA-3_(26247903087).jpg"
         }
     },
     {
@@ -384,10 +384,10 @@
             "Its curved wingtips, inspired by the A350's, add 3.7 m to the wingspan of the original A330."
         ],
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a330-900-9e21b2e0.jpg",
-            "author": "Alex Cheban, derivative work Lämpel",
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a330-900-abeaed08.jpg",
+            "author": "New York-air",
             "license": "CC BY-SA 4.0",
-            "page": "https://commons.wikimedia.org/wiki/File:Airbus_A330neo_crop.jpg"
+            "page": "https://commons.wikimedia.org/wiki/File:Airbus_A330neo_F-WTTN_39.jpg"
         }
     },
     {
@@ -435,10 +435,10 @@
         ],
         "family_comparison": "It's 11.7 m longer than the A340-300.",
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a340-600-311a4c42.jpg",
-            "author": "Mitchul Hope",
-            "license": "CC BY-SA 2.0",
-            "page": "https://commons.wikimedia.org/wiki/File:Airbus_Industrie_F-WWCA_Airbus_A340-642_Toulouse-Blagnac_Airport_(TLS_LFBO)_(52726019558).jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a340-600-00278521.jpg",
+            "author": "Mees Jansen",
+            "license": "CC BY 4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Airbus_A340-600_Universal_Sky_Carrier_(USC)_-_D-AUSZ_landing_at_Schiphol_Amsterdam.jpg"
         }
     },
     {
@@ -688,10 +688,10 @@
         ],
         "family_comparison": "It's 5.9 m shorter than the 737-800.",
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/737-700-7a1e6d35.jpg",
-            "author": "PlanespotterA320",
-            "license": "CC BY-SA 4.0",
-            "page": "https://commons.wikimedia.org/wiki/File:N730SW_737-7H4.jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/737-700-ffc34afa.jpg",
+            "author": "Riik@mctr",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Boeing_Business_Jet_Boeing_737-700_(N50TC)_@MAN,_May_2016_(26474424740).jpg"
         }
     },
     {
@@ -715,10 +715,10 @@
             "The best-selling 737 before the MAX, with almost 5,000 built."
         ],
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/737-800-0d728b55.jpg",
-            "author": "Eric Salard",
-            "license": "CC BY-SA 2.0",
-            "page": "https://commons.wikimedia.org/wiki/File:American_Airlines,_Boeing_737-823(WL),_N969AN_-_LAX_(22300501588).jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/737-800-9c2088a3.jpg",
+            "author": "Aeroprints.com",
+            "license": "CC BY-SA 3.0",
+            "page": "https://commons.wikimedia.org/wiki/File:N371BC_Boeing_737_BBJ.2_(7421889270).jpg"
         }
     },
     {
@@ -742,10 +742,10 @@
         ],
         "family_comparison": "It's 2.6 m longer than the 737-800.",
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/737-900er-8fd1fdf0.jpg",
-            "author": "ERIC SALARD from PARIS, FRANCE",
-            "license": "CC BY-SA 2.0",
-            "page": "https://commons.wikimedia.org/wiki/File:N834DN_(24085441932).jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/737-900er-b68d3ca0.jpg",
+            "author": "Papas Dos from Moscow, Russia",
+            "license": "CC BY 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:HZ-ATR_B739(ER_BBJ3)_Alatheer_Group_VKO_UUWW_(33627450275).jpg"
         }
     },
     {
@@ -793,10 +793,10 @@
         ],
         "family_comparison": "It's 5.6 m longer than the 747-400.",
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/747-8-5ec09186.jpg",
-            "author": "Aeroprints.com",
-            "license": "CC BY-SA 3.0",
-            "page": "https://commons.wikimedia.org/wiki/File:N6067E_Boeing_747_Boeing_Co_(7302845084).jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/747-8-d14918ad.jpg",
+            "author": "Boeing_747-8F_N5017Q_inflight.jpg: Pat Bell derivative work: Altair78 (talk)",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Boeing_747-8F_N5017Q_in-flight.jpg"
         }
     },
     {
@@ -1026,10 +1026,10 @@
         ],
         "family_comparison": "It's 13 m longer than the 777-200ER.",
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/777-9-3f29a63b.jpg",
-            "author": "Tomás Del Coro from Fabulous Las Vegas, Nevada, USA",
-            "license": "CC BY-SA 4.0",
-            "page": "https://commons.wikimedia.org/wiki/File:N779XX_2020_BOEING_777-9_s_n_64241_(51892164803).jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/777-9-09b69ab6.jpg",
+            "author": "Michael Steffen from Schweiz",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:N779XW_BFI_22.03.2022_(54290535682).jpg"
         }
     },
     {
@@ -1077,10 +1077,10 @@
             "The cabin is pressurised to the equivalent of 6,000 ft instead of the usual 8,000, so you land less tired."
         ],
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/787-8-41d305f8.jpg",
-            "author": "Cameron",
-            "license": "CC BY 2.0",
-            "page": "https://commons.wikimedia.org/wiki/File:Boeing_787-8_Dreamliner_N787FT_Everett_touchdown.jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/787-8-60c56c13.jpg",
+            "author": "H. Michael Miley from Schaumburg, USA",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Boeing_787_Dreamliner_arrival_Airventure_2011.jpg"
         }
     },
     {
@@ -1103,10 +1103,10 @@
         ],
         "family_comparison": "It's 6.1 m longer than the 787-8.",
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/787-9-fea72423.jpg",
-            "author": "Gordon Werner from Seattle, United States, derivative work Lämpel",
-            "license": "CC BY 2.0",
-            "page": "https://commons.wikimedia.org/wiki/File:First_flight_of_Boeing_787-9_crop.jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/787-9-877ebd0b.jpg",
+            "author": "pjs2005 from Hampshire, UK",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Boeing,_B787-9_Dreamliner,_N789EX_(14656576605).jpg"
         }
     },
     {
@@ -1484,10 +1484,10 @@
             "A new wing and geared turbofan engines cut its fuel burn by about 17% compared with the first E190."
         ],
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/e190-e2-eeed2019.jpg",
-            "author": "Alan Edwards from Chessington, UK",
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/e190-e2-4137ae1b.jpg",
+            "author": "pjs2005 from Hampshire, UK",
             "license": "CC BY-SA 2.0",
-            "page": "https://commons.wikimedia.org/wiki/File:PR-ZEY_E190-E2_(FAB-EGLF)_(28498436022).jpg"
+            "page": "https://commons.wikimedia.org/wiki/File:Farnborough_Airshow_2018_(43420667581)_(cropped).jpg"
         }
     },
     {
@@ -1582,10 +1582,10 @@
             "It flies into Lukla, the gateway to Everest, where the sloping runway is just 527 m long."
         ],
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/l-410-dae3d99b.jpg",
-            "author": "Aeroprints.com",
-            "license": "CC BY-SA 3.0",
-            "page": "https://commons.wikimedia.org/wiki/File:S2-AEI_Let_L.410_Rupashi_Bangla_Airlines_(7838824996).jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/l-410-b675205a.jpg",
+            "author": "Julian Herzog (Website)",
+            "license": "CC BY 4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:LET_L-410NG_OK-NGA_ILA_Berlin_2016_09.jpg"
         }
     },
     {
@@ -1606,10 +1606,10 @@
             "Saab, also known for fighter jets and once for cars, first developed it with America's Fairchild."
         ],
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/saab-340-b416b47f.jpg",
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/saab-340-c296d55f.jpg",
             "author": "Bene Riobó",
             "license": "CC BY-SA 4.0",
-            "page": "https://commons.wikimedia.org/wiki/File:SE-LJN_Saab_340_Nextjet_KSD.jpg"
+            "page": "https://commons.wikimedia.org/wiki/File:SE-LRD_Saab_340_Saab_Aircraft_VBY_01.jpg"
         }
     },
     {
