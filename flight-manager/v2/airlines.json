@@ -260,7 +260,7 @@
     {
         "iata": "4M",
         "icao": "MGH",
-        "name": "MAVI GOK AIRLINES"
+        "name": "Mavi Gök Airlines"
     },
     {
         "iata": "4N",
@@ -1121,7 +1121,7 @@
     {
         "iata": "C6",
         "icao": "MFX",
-        "name": "My Freighter"
+        "name": "Centrum Air"
     },
     {
         "iata": "C7",
@@ -1853,7 +1853,7 @@
     {
         "iata": "GM",
         "icao": "TMG",
-        "name": "Tri-MG Intra Asia Airlines"
+        "name": "Asia Cargo Airlines"
     },
     {
         "iata": "GO",
@@ -2120,7 +2120,7 @@
     {
         "iata": "IQ",
         "icao": "QAZ",
-        "name": "Qazaq Air"
+        "name": "Vietjet Qazaqstan"
     },
     {
         "iata": "IR",
@@ -2371,7 +2371,7 @@
     {
         "iata": "K6",
         "icao": "KHV",
-        "name": "Cambodia Angkor Air"
+        "name": "Air Cambodia"
     },
     {
         "iata": "KI",
@@ -2579,7 +2579,7 @@
     {
         "iata": "YQ",
         "icao": "LCT",
-        "name": "TAR Aerolineas"
+        "name": "TAR México"
     },
     {
         "iata": "LD",
@@ -3077,7 +3077,7 @@
     {
         "iata": "OB",
         "icao": "BOV",
-        "name": "Boliviana de Aviacion"
+        "name": "Boliviana de Aviación"
     },
     {
         "iata": "6O",
@@ -3314,7 +3314,7 @@
     {
         "iata": "PS",
         "icao": "AUI",
-        "name": "UIA"
+        "name": "Ukraine International Airlines"
     },
     {
         "iata": "7P",
@@ -3498,7 +3498,7 @@
     {
         "iata": "R6",
         "icao": "DNU",
-        "name": "DOT LT"
+        "name": "DAT LT"
     },
     {
         "iata": "R7",
@@ -3874,7 +3874,7 @@
     {
         "iata": "TA",
         "icao": "TAI",
-        "name": "TACA"
+        "name": "Avianca El Salvador"
     },
     {
         "iata": "TC",
@@ -3944,7 +3944,7 @@
     {
         "iata": "TM",
         "icao": "LAM",
-        "name": "AirMozambique"
+        "name": "Air Mozambique"
     },
     {
         "iata": "TN",
@@ -4232,8 +4232,8 @@
     },
     {
         "iata": "VC",
-        "icao": "VAL",
-        "name": "Voyageur Airways"
+        "icao": "SRY",
+        "name": "Aleutian Airways"
     },
     {
         "iata": "C0",
@@ -4276,7 +4276,7 @@
     {
         "iata": "A0",
         "icao": "EFW",
-        "name": "British Airways EuroFlyer"
+        "name": "BA Euroflyer"
     },
     {
         "iata": "VM",
@@ -4425,7 +4425,7 @@
     {
         "iata": "WF",
         "icao": "WIF",
-        "name": "Wideroe"
+        "name": "Widerøe"
     },
     {
         "iata": "WI",
@@ -4514,7 +4514,7 @@
     {
         "iata": "XE",
         "icao": "JSX",
-        "name": "JetSuiteX"
+        "name": "JSX"
     },
     {
         "iata": "XF",
@@ -4619,7 +4619,7 @@
     {
         "iata": "YD",
         "icao": "SYG",
-        "name": "Synergy Aviation"
+        "name": "Ascend Airways"
     },
     {
         "iata": "YG",
@@ -4768,7 +4768,7 @@
     {
         "iata": "2R",
         "icao": "RLB",
-        "name": "Sunlight Express Airways"
+        "name": "Sunlight Air"
     },
     {
         "iata": "3P",
@@ -4868,15 +4868,18 @@
     },
     {
         "iata": "EX",
-        "name": "Regional Express Americas SAS"
+        "icao": "AVR",
+        "name": "Avianca Express"
     },
     {
         "iata": "FC",
-        "name": "Vee H Aviation"
+        "icao": "FCA",
+        "name": "Link Airways"
     },
     {
         "iata": "FO",
-        "name": "F.B. Lineas Aereas"
+        "icao": "FBZ",
+        "name": "Flybondi"
     },
     {
         "iata": "FQ",
@@ -5015,7 +5018,8 @@
     },
     {
         "iata": "WH",
-        "name": "LA Nueva Aerolinea"
+        "icao": "WWP",
+        "name": "Wingo Panama"
     },
     {
         "iata": "WU",
@@ -5025,7 +5029,7 @@
     {
         "iata": "WV",
         "icao": "FLN",
-        "name": "Fly Namibia"
+        "name": "FlyNamibia"
     },
     {
         "iata": "YI",
@@ -5071,8 +5075,8 @@
     },
     {
         "iata": "4L",
-        "icao": "LAU",
-        "name": "LAS Cargo"
+        "icao": "OOO",
+        "name": "OneClick Airways"
     },
     {
         "iata": "0A",
@@ -5156,8 +5160,8 @@
     },
     {
         "iata": "3L",
-        "icao": "ISK",
-        "name": "InterSky"
+        "icao": "ADY",
+        "name": "Air Arabia Abu Dhabi"
     },
     {
         "iata": "4Q",
@@ -5200,8 +5204,8 @@
     },
     {
         "iata": "A2",
-        "icao": "AZI",
-        "name": "Astra Airlines"
+        "icao": "AWG",
+        "name": "Animawings"
     },
     {
         "iata": "BE",

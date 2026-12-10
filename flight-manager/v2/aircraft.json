@@ -392,6 +392,32 @@
     },
     {
         "iata": [
+            "342"
+        ],
+        "name": "Airbus A340-200",
+        "short": "A340-200",
+        "manufacturer": "Airbus",
+        "family": "A340 family",
+        "first_flight": "1992-04-01",
+        "wingspan_m": 60.3,
+        "length_m": 59.4,
+        "range_km": 13500,
+        "seats_min": 210,
+        "seats_max": 250,
+        "engines": "CFM56-5C",
+        "facts": [
+            "In 1993 one flew nonstop from the Paris Air Show to Auckland, the first nonstop flight between Europe and New Zealand."
+        ],
+        "family_comparison": "The shortest member of the A340 family, 4.3 m shorter than the A340-300.",
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a340-200-83d66bf4.jpg",
+            "author": "N509FZ",
+            "license": "CC BY-SA 4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:SU-GGG@PEK_(20240531114053).jpg"
+        }
+    },
+    {
+        "iata": [
             "343"
         ],
         "name": "Airbus A340-300",
@@ -409,10 +435,36 @@
             "Its four engines let it fly the most direct routes over oceans, at a time when twin-engine jets still had to stay within a set flying time of an airport."
         ],
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a340-300-24ddf750.jpg",
-            "author": "Laurent ERRERA from L'Union, France, derivative work Lämpel",
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a340-300-7f74808b.jpg",
+            "author": "Laurent ERRERA from L'Union, France",
             "license": "CC BY-SA 2.0",
-            "page": "https://commons.wikimedia.org/wiki/File:Airbus_A340-300_Airbus_Industries_(AIB)_%27House_colors%27_F-WWAI_-_MSN_001_crop.jpg"
+            "page": "https://commons.wikimedia.org/wiki/File:Airbus_A340-300_Airbus_Industries_(AIB)_%22House_colors%22_F-WWAI_-_MSN_001_(10223075916).jpg"
+        }
+    },
+    {
+        "iata": [
+            "345"
+        ],
+        "name": "Airbus A340-500",
+        "short": "A340-500",
+        "manufacturer": "Airbus",
+        "family": "A340 family",
+        "first_flight": "2002-02-11",
+        "wingspan_m": 63.45,
+        "length_m": 67.93,
+        "range_km": 16670,
+        "seats_min": 270,
+        "seats_max": 310,
+        "engines": "Rolls-Royce Trent 500",
+        "facts": [
+            "Singapore Airlines flew it nonstop between Singapore and Newark in about 18 hours, in the end with only 100 business-class seats on board."
+        ],
+        "family_comparison": "It's 4.2 m longer than the A340-300.",
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a340-500-2bb3b835.jpg",
+            "author": "Laurent ERRERA from L'Union, France",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Airbus_A340-500_Gouvernement_Alg%C3%A9rien_-_Algerian_Government_7T-VPP_-_MSN_917_(2978988197).jpg"
         }
     },
     {
@@ -433,7 +485,7 @@
         "facts": [
             "It was the longest airliner in the world until the Boeing 747-8 arrived."
         ],
-        "family_comparison": "It's 11.7 m longer than the A340-300.",
+        "family_comparison": "The longest member of the A340 family, 11.7 m longer than the A340-300.",
         "photo": {
             "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/a340-600-00278521.jpg",
             "author": "Mees Jansen",
@@ -494,7 +546,8 @@
     },
     {
         "iata": [
-            "388"
+            "388",
+            "380"
         ],
         "name": "Airbus A380",
         "short": "A380",
@@ -514,6 +567,57 @@
             "author": "Laurent ERRERA from L'Union, France",
             "license": "CC BY-SA 2.0",
             "page": "https://commons.wikimedia.org/wiki/File:Airbus_A380-800_Airbus_Industries_(AIB)_%22House_colors%22_F-WWOW_-_MSN_001_(9880883605).jpg"
+        }
+    },
+    {
+        "iata": [
+            "A81"
+        ],
+        "name": "Antonov An-148",
+        "short": "An-148",
+        "manufacturer": "Antonov",
+        "family": "An-148 family",
+        "first_flight": "2004-12-17",
+        "wingspan_m": 28.91,
+        "length_m": 29.13,
+        "range_km": 4400,
+        "seats_min": 68,
+        "seats_max": 85,
+        "engines": "Progress D-436-148",
+        "facts": [
+            "Its engines hang from a high wing, well clear of stones and debris thrown up on rough runways."
+        ],
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/an-148-b5f70ecf.jpg",
+            "author": "Oleg V. Belyakov - AirTeamImages",
+            "license": "CC BY-SA 3.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Antonov_An-148-100A,_Antonov_Design_Bureau_AN1317392.jpg"
+        }
+    },
+    {
+        "iata": [
+            "A58"
+        ],
+        "name": "Antonov An-158",
+        "short": "An-158",
+        "manufacturer": "Antonov",
+        "family": "An-148 family",
+        "first_flight": "2010-04-28",
+        "wingspan_m": 28.91,
+        "length_m": 30.83,
+        "range_km": 2500,
+        "seats_min": 86,
+        "seats_max": 99,
+        "engines": "Progress D-436-148",
+        "facts": [
+            "Cuba's Cubana de Aviación was its main airline customer from 2013, and grounded the whole fleet in 2018 after repeated technical failures."
+        ],
+        "family_comparison": "The longest member of the An-148 family, 1.7 m longer than the An-148.",
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/an-158-4fc612c8.jpg",
+            "author": "Aeroprints.com",
+            "license": "CC BY-SA 3.0",
+            "page": "https://commons.wikimedia.org/wiki/File:UR-NTN_Antonov_An-158_(7286020174).jpg"
         }
     },
     {
@@ -538,6 +642,154 @@
             "author": "Rodion Kuznetsov",
             "license": "CC BY-SA 4.0",
             "page": "https://commons.wikimedia.org/wiki/File:Angara_Airlines_Antonov_An-24RV_RA-47302.jpg"
+        }
+    },
+    {
+        "iata": [
+            "AR1"
+        ],
+        "name": "Avro RJ100",
+        "short": "Avro RJ100",
+        "manufacturer": "Avro International",
+        "family": "BAe 146 family",
+        "wingspan_m": 26.34,
+        "length_m": 30.99,
+        "range_km": 3340,
+        "seats_min": 97,
+        "seats_max": 112,
+        "engines": "Honeywell LF 507",
+        "facts": [
+            "Its four engines descend from the turboshaft that powers the twin-rotor Chinook helicopter."
+        ],
+        "family_comparison": "It's 2.4 m longer than the BAe 146-200.",
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/avro-rj100-058364c9.jpg",
+            "author": "Ronnie Macdonald from Chelmsford and Largs, United Kingdom",
+            "license": "CC BY 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:British_Aerospace_Avro_RJ100_(14521581727).jpg"
+        }
+    },
+    {
+        "iata": [
+            "AR8"
+        ],
+        "name": "Avro RJ85",
+        "short": "Avro RJ85",
+        "manufacturer": "Avro International",
+        "family": "BAe 146 family",
+        "wingspan_m": 26.34,
+        "length_m": 28.55,
+        "range_km": 3650,
+        "seats_min": 85,
+        "seats_max": 100,
+        "engines": "Honeywell LF 507",
+        "facts": [
+            "In 2017 an Airlink RJ85 made the first commercial airline flight ever to the remote Atlantic island of Saint Helena."
+        ],
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/avro-rj85-eff1791b.jpg",
+            "author": "Paul Haywood",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Dubai_Air_Wing_Avro_RJ85_(A6-RJ1)_at_Sarajevo.jpg"
+        }
+    },
+    {
+        "iata": [
+            "141"
+        ],
+        "name": "BAe 146-100",
+        "short": "BAe 146-100",
+        "manufacturer": "British Aerospace",
+        "family": "BAe 146 family",
+        "first_flight": "1981-09-03",
+        "wingspan_m": 26.34,
+        "length_m": 26.19,
+        "range_km": 3870,
+        "seats_min": 70,
+        "seats_max": 82,
+        "engines": "Lycoming ALF 502",
+        "facts": [
+            "In 1985 it brought the first scheduled jet service to Aspen, Colorado, whose airport sits 2,380 m up in the Rockies."
+        ],
+        "family_comparison": "It's 2.4 m shorter than the BAe 146-200.",
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/bae-146-100-b3ea58ae.jpg",
+            "author": "dxme from Schweiz",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:RAF_Queens_Flight_British_Aerospace_BAe_146-100_CC.2_-_ZE700_-_ZRH_(24243620679).jpg"
+        }
+    },
+    {
+        "iata": [
+            "142"
+        ],
+        "name": "BAe 146-200",
+        "short": "BAe 146-200",
+        "manufacturer": "British Aerospace",
+        "family": "BAe 146 family",
+        "wingspan_m": 26.34,
+        "length_m": 28.55,
+        "range_km": 3650,
+        "seats_min": 85,
+        "seats_max": 100,
+        "engines": "Lycoming ALF 502",
+        "facts": [
+            "Quiet and able to fly a steep approach, it was for years the only regular jet airliner allowed into London City Airport."
+        ],
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/bae-146-200-bcc02b6f.jpg",
+            "author": "Anna Zvereva from Tallinn, Estonia",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Royal_Air_Force,_ZE708,_BAe_146-200_(34579874945).jpg"
+        }
+    },
+    {
+        "iata": [
+            "143"
+        ],
+        "name": "BAe 146-300",
+        "short": "BAe 146-300",
+        "manufacturer": "British Aerospace",
+        "family": "BAe 146 family",
+        "wingspan_m": 26.34,
+        "length_m": 30.99,
+        "range_km": 3340,
+        "seats_min": 97,
+        "seats_max": 112,
+        "engines": "Lycoming ALF 502",
+        "facts": [
+            "Its engines have no thrust reversers: to slow down, the tail cone splits open into a large airbrake."
+        ],
+        "family_comparison": "It's 2.4 m longer than the BAe 146-200.",
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/bae-146-300-febe3878.jpg",
+            "author": "Andrew Thomas from Shrewsbury, UK",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:British_Aerospace_BAe-146-300_G-LUXE_British_Aerospace,_Farnborough_UK,_September_1988._(5589887710).jpg"
+        }
+    },
+    {
+        "iata": [
+            "BEH",
+            "BE1"
+        ],
+        "name": "Beechcraft 1900D",
+        "short": "Beech 1900D",
+        "manufacturer": "Beechcraft",
+        "wingspan_m": 17.64,
+        "length_m": 17.62,
+        "range_km": 707,
+        "seats_min": 19,
+        "seats_max": 19,
+        "engines": "Pratt & Whitney Canada PT6A-67D",
+        "facts": [
+            "Its raised roof lets most passengers walk upright, a rarity among 19-seat airliners."
+        ],
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/beech-1900d-89939c34.jpg",
+            "author": "Myself (Adrian Pingstone).",
+            "license": "Public domain",
+            "page": "https://commons.wikimedia.org/wiki/File:Beechcraft_1900D_(code_T-729)_of_the_Swiss_Air_Force_arrives_Fairford_7Jul2016_arp.jpg"
         }
     },
     {
@@ -661,16 +913,121 @@
         ],
         "family_comparison": "It's 2.6 m longer than the 737 MAX 8.",
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/737-max-9-59c43b27.jpg",
-            "author": "Clemens Vasters from Viersen, Germany, Germany",
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/737-max-9-60d1144b.jpg",
+            "author": "Jeff Hitchcock from Seattle, WA, USA",
             "license": "CC BY 2.0",
-            "page": "https://commons.wikimedia.org/wiki/File:N7379E_-_Boeing_737_MAX_9.jpg"
+            "page": "https://commons.wikimedia.org/wiki/File:Boeing,_N7379E,_Boeing_737-9_MAX.jpg"
+        }
+    },
+    {
+        "iata": [
+            "733"
+        ],
+        "name": "Boeing 737-300",
+        "short": "737-300",
+        "manufacturer": "Boeing",
+        "family": "737 Classic family",
+        "first_flight": "1984-02-24",
+        "wingspan_m": 28.88,
+        "length_m": 33.4,
+        "range_km": 4176,
+        "seats_min": 126,
+        "seats_max": 149,
+        "engines": "CFM56-3",
+        "facts": [
+            "Its engines hang so close to the ground that their intakes are flattened at the bottom, a shape nicknamed the “hamster pouch”."
+        ],
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/737-300-681749ac.jpg",
+            "author": "Aero Icarus from Zürich, Switzerland",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Untitled_Boeing_737-35B;_N789LS@HKG;04.08.2011_615qw_(6207994252).jpg"
+        }
+    },
+    {
+        "iata": [
+            "734"
+        ],
+        "name": "Boeing 737-400",
+        "short": "737-400",
+        "manufacturer": "Boeing",
+        "family": "737 Classic family",
+        "first_flight": "1988-02-19",
+        "wingspan_m": 28.88,
+        "length_m": 36.45,
+        "range_km": 3815,
+        "seats_min": 147,
+        "seats_max": 168,
+        "engines": "CFM56-3",
+        "facts": [
+            "Alaska Airlines flew some as combis until 2017, with cargo in the front of the cabin and passengers behind."
+        ],
+        "family_comparison": "The longest member of the 737 Classic family, 3.1 m longer than the 737-300.",
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/737-400-5eaf9748.jpg",
+            "author": "TNI Angkatan Udara, Kopasgat",
+            "license": "Public domain",
+            "page": "https://commons.wikimedia.org/wiki/File:Indonesian_Air_Force_Boeing_737-400_(A-7306).jpg"
+        }
+    },
+    {
+        "iata": [
+            "735",
+            "73E"
+        ],
+        "name": "Boeing 737-500",
+        "short": "737-500",
+        "manufacturer": "Boeing",
+        "family": "737 Classic family",
+        "first_flight": "1989-06-30",
+        "wingspan_m": 28.88,
+        "length_m": 31.01,
+        "range_km": 4398,
+        "seats_min": 110,
+        "seats_max": 132,
+        "engines": "CFM56-3",
+        "facts": [
+            "Many Russian airlines bought it second-hand to replace their Soviet-built jets."
+        ],
+        "family_comparison": "The shortest member of the 737 Classic family, 2.4 m shorter than the 737-300.",
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/737-500-36994dad.jpg",
+            "author": "Eric Salard",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Boeing_737-500_(C-FPHS)_takes_off_from_Los_Angeles_International_Airport.jpg"
+        }
+    },
+    {
+        "iata": [
+            "736"
+        ],
+        "name": "Boeing 737-600",
+        "short": "737-600",
+        "manufacturer": "Boeing",
+        "family": "737 Next Generation family",
+        "first_flight": "1998-01-22",
+        "wingspan_m": 34.32,
+        "length_m": 31.24,
+        "range_km": 5991,
+        "seats_min": 110,
+        "seats_max": 130,
+        "engines": "CFM56-7B",
+        "facts": [
+            "Only 69 were built, and it is the one 737 Next Generation that was never offered with winglets."
+        ],
+        "family_comparison": "It's 8.2 m shorter than the 737-800.",
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/737-600-27b608ad.jpg",
+            "author": "Tomás Del Coro from Las Vegas, Nevada, USA",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:(EG_%26_G)_N288DP_Boeing_737-600_C-N_29892_(5641861676).jpg"
         }
     },
     {
         "iata": [
             "73G",
-            "73W"
+            "73W",
+            "7S7"
         ],
         "name": "Boeing 737-700",
         "short": "737-700",
@@ -767,15 +1124,16 @@
             "It was the first 747 flown by two pilots: a new digital cockpit replaced the flight engineer."
         ],
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/747-400-2b788672.jpg",
-            "author": "Luis Argerich from Buenos Aires, Argentina",
-            "license": "CC BY 2.0",
-            "page": "https://commons.wikimedia.org/wiki/File:British_Airways_Boeing_747-400_leaving_town.jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/747-400-fac13693.jpg",
+            "author": "Suga",
+            "license": "CC BY-SA 2.5",
+            "page": "https://commons.wikimedia.org/wiki/File:JASDF_Boeing_747-400_taking_off_at_Chitose_Air_Base.jpg"
         }
     },
     {
         "iata": [
-            "74H"
+            "74H",
+            "748"
         ],
         "name": "Boeing 747-8",
         "short": "747-8",
@@ -793,10 +1151,10 @@
         ],
         "family_comparison": "It's 5.6 m longer than the 747-400.",
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/747-8-d14918ad.jpg",
-            "author": "Boeing_747-8F_N5017Q_inflight.jpg: Pat Bell derivative work: Altair78 (talk)",
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/747-8-b6230334.jpg",
+            "author": "747-8I_(N6067E).jpg: Dave Subelack from YYC, Canada derivative work: Altair78 (talk)",
             "license": "CC BY-SA 2.0",
-            "page": "https://commons.wikimedia.org/wiki/File:Boeing_747-8F_N5017Q_in-flight.jpg"
+            "page": "https://commons.wikimedia.org/wiki/File:747-8I_(N6067E)_takeoff.jpg"
         }
     },
     {
@@ -819,10 +1177,10 @@
             "Production ended in 2004, yet it still flies across the Atlantic every day."
         ],
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/757-200-46d423f2.jpg",
-            "author": "Dylan Ashe from San Jose, USA",
-            "license": "CC BY-SA 2.0",
-            "page": "https://commons.wikimedia.org/wiki/File:American_Airlines_Boeing_757-200_N605AA_SJC.jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/757-200-e9c2910a.jpg",
+            "author": "Pseudopanax at English Wikipedia",
+            "license": "Public domain",
+            "page": "https://commons.wikimedia.org/wiki/File:RNZAF_Boeing_757-200_flying_in_blue_sky.jpg"
         }
     },
     {
@@ -853,8 +1211,34 @@
     },
     {
         "iata": [
+            "762"
+        ],
+        "name": "Boeing 767-200ER",
+        "short": "767-200ER",
+        "manufacturer": "Boeing",
+        "family": "767 family",
+        "wingspan_m": 47.57,
+        "length_m": 48.51,
+        "range_km": 12200,
+        "seats_min": 181,
+        "seats_max": 255,
+        "engines": "CF6-80, JT9D or PW4000",
+        "facts": [
+            "In 1988 an Air Mauritius 767-200ER flew 16,000 km nonstop from Halifax, Canada, to Mauritius, a distance record for a twinjet at the time."
+        ],
+        "family_comparison": "It's 6.4 m shorter than the 767-300ER.",
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/767-200er-15879f50.jpg",
+            "author": "MarcelX42",
+            "license": "CC BY-SA 4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Hamburg_Airport_Brunei_Government_Boeing_767-27GER_V8-MHB_(DSC02392).jpg"
+        }
+    },
+    {
+        "iata": [
             "763",
-            "76W"
+            "76W",
+            "76P"
         ],
         "name": "Boeing 767-300ER",
         "short": "767-300ER",
@@ -871,10 +1255,10 @@
             "In 1985 the 767 opened the Atlantic to twin-engine jets, which until then had to stay close to an airport."
         ],
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/767-300er-62e64890.jpg",
-            "author": "Ken H / @chippyho",
-            "license": "CC BY-SA 2.0",
-            "page": "https://commons.wikimedia.org/wiki/File:Boeing_767-300ER_(Japan_Airlines)_JA616J_.jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/767-300er-623c9e7e.jpg",
+            "author": "N509FZ",
+            "license": "CC BY-SA 4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:FACh985@PEK_(20250514165404).jpg"
         }
     },
     {
@@ -973,10 +1357,10 @@
         ],
         "family_comparison": "It's 10.1 m longer than the 777-200ER.",
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/777-300-a42dcb4a.jpg",
-            "author": "Hugo LUC",
-            "license": "CC BY-SA 4.0",
-            "page": "https://commons.wikimedia.org/wiki/File:Boeing_777-300_-_F-GSQL_from_Air_France_landing_at_LFBT_airport.jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/777-300-8312c977.jpg",
+            "author": "Kentaro Iemoto from Tokyo, Japan",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:JAL_B777-300(JA8941)_(6902637949).jpg"
         }
     },
     {
@@ -999,10 +1383,10 @@
         ],
         "family_comparison": "It's 10.1 m longer than the 777-200ER.",
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/777-300er-9d99f36d.jpg",
-            "author": "simon butler from halesowen, uk",
-            "license": "CC BY 2.0",
-            "page": "https://commons.wikimedia.org/wiki/File:PARIS_LE_BOURGET_20_AND_23_JUNE_2003_BOEING_777_N5017V_(49163005428).jpg"
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/777-300er-00f3e806.jpg",
+            "author": "Liam Thompson",
+            "license": "CC BY-SA 4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Japan_Air_Self-Defence_Force_Boeing_777-300ER_80-1111_short_final_at_LAX.jpg"
         }
     },
     {
@@ -1034,7 +1418,8 @@
     },
     {
         "iata": [
-            "781"
+            "781",
+            "78J"
         ],
         "name": "Boeing 787-10",
         "short": "787-10",
@@ -1052,10 +1437,10 @@
         ],
         "family_comparison": "The longest member of the 787 family, 11.6 m longer than the 787-8.",
         "photo": {
-            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/787-10-3bc0db66.jpg",
-            "author": "Danny Yu",
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/787-10-f59f39fa.jpg",
+            "author": "Bahnfrend",
             "license": "CC BY-SA 4.0",
-            "page": "https://commons.wikimedia.org/wiki/File:United_Airlines_Boeing_787-10_on_finals_at_Beijing_Capital_Airport.jpg"
+            "page": "https://commons.wikimedia.org/wiki/File:Singapore_Airlines_Boeing_787_9V-SCI_Perth_2024_(01).jpg"
         }
     },
     {
@@ -1111,6 +1496,32 @@
     },
     {
         "iata": [
+            "CR1"
+        ],
+        "name": "Bombardier CRJ100",
+        "short": "CRJ100",
+        "manufacturer": "Bombardier",
+        "family": "CRJ family",
+        "first_flight": "1991-05-10",
+        "wingspan_m": 21.18,
+        "length_m": 26.77,
+        "range_km": 3056,
+        "seats_min": 50,
+        "seats_max": 50,
+        "engines": "GE CF34-3A1",
+        "facts": [
+            "Lufthansa CityLine put it into service in 1992, three years before Embraer's rival ERJ 145 had even flown."
+        ],
+        "family_comparison": "The shortest member of the CRJ family, 5.5 m shorter than the CRJ700.",
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/crj100-acbde8a4.jpg",
+            "author": "contri from Yonezawa-Shi, Yamagata, Japan",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:BRIT_AIR_Bombardier_CRJ100_(C-FCRJ_7001)_(4581391588).jpg"
+        }
+    },
+    {
+        "iata": [
             "CRK"
         ],
         "name": "Bombardier CRJ1000",
@@ -1127,7 +1538,7 @@
         "facts": [
             "The largest CRJ ever built. Spain's Air Nostrum flies more of them than any other airline."
         ],
-        "family_comparison": "It's 6.8 m longer than the CRJ700.",
+        "family_comparison": "The longest member of the CRJ family, 6.8 m longer than the CRJ700.",
         "photo": {
             "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/crj1000-c2277839.jpg",
             "author": "Bene Riobó",
@@ -1152,7 +1563,7 @@
         "facts": [
             "Its overhead bins are too small for most roller bags, so yours is often taken at the aircraft door and handed back on arrival."
         ],
-        "family_comparison": "It's 5.5 m shorter than the CRJ700.",
+        "family_comparison": "The shortest member of the CRJ family, 5.5 m shorter than the CRJ700.",
         "photo": {
             "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/crj200-00dc44c7.jpg",
             "author": "Bene Riobó",
@@ -1261,6 +1672,31 @@
     },
     {
         "iata": [
+            "CN1",
+            "CNC"
+        ],
+        "name": "Cessna 208 Caravan",
+        "short": "Caravan",
+        "manufacturer": "Cessna",
+        "first_flight": "1982-12-09",
+        "wingspan_m": 15.87,
+        "length_m": 12.67,
+        "range_km": 1785,
+        "seats_min": 9,
+        "seats_max": 13,
+        "engines": "Pratt & Whitney Canada PT6A-114A or PT6A-140",
+        "facts": [
+            "Its cargo version was built for FedEx, which still flies more than 200 of them as feeders to small towns."
+        ],
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/caravan-20a13133.jpg",
+            "author": "Anna Zvereva from Tallinn, Estonia",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Cessna_Aircraft_Company,_N867EX,_Cessna_208B_Grand_Caravan_(35292959960).jpg"
+        }
+    },
+    {
+        "iata": [
             "DHT"
         ],
         "name": "De Havilland Canada DHC-6 Twin Otter",
@@ -1359,6 +1795,31 @@
             "author": "Fabian Roudra Baroi",
             "license": "CC BY-SA 4.0",
             "page": "https://commons.wikimedia.org/wiki/File:Air_Canada_Express_(DASH_8-400)_07.jpg"
+        }
+    },
+    {
+        "iata": [
+            "D38"
+        ],
+        "name": "Dornier 328",
+        "short": "Dornier 328",
+        "manufacturer": "Dornier",
+        "family": "Dornier 328 family",
+        "first_flight": "1991-12-06",
+        "wingspan_m": 20.98,
+        "length_m": 21.28,
+        "range_km": 1852,
+        "seats_min": 30,
+        "seats_max": 33,
+        "engines": "Pratt & Whitney Canada PW119",
+        "facts": [
+            "Its streamlined fuselage was shaped for speed, so it cruises faster than most turboprop airliners."
+        ],
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/dornier-328-727a192f.jpg",
+            "author": "Bill Larkins",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Dornier_328_N328GT_(4945620562).jpg"
         }
     },
     {
@@ -1518,11 +1979,63 @@
     },
     {
         "iata": [
+            "ER3"
+        ],
+        "name": "Embraer ERJ 135",
+        "short": "ERJ 135",
+        "manufacturer": "Embraer",
+        "family": "ERJ family",
+        "wingspan_m": 20.04,
+        "length_m": 26.34,
+        "range_km": 3241,
+        "seats_min": 37,
+        "seats_max": 37,
+        "engines": "Rolls-Royce AE 3007",
+        "facts": [
+            "Embraer also turned it into a business jet, the Legacy 600."
+        ],
+        "family_comparison": "The shortest member of the ERJ family, 3.5 m shorter than the ERJ 145.",
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/erj-135-bb5d7364.jpg",
+            "author": "Björn Strey",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Embraer_ERJ_135_(Belgian_AF)_(2434070116).jpg"
+        }
+    },
+    {
+        "iata": [
+            "ERD"
+        ],
+        "name": "Embraer ERJ 140",
+        "short": "ERJ 140",
+        "manufacturer": "Embraer",
+        "family": "ERJ family",
+        "first_flight": "2000-06-27",
+        "wingspan_m": 20.04,
+        "length_m": 28.45,
+        "range_km": 3056,
+        "seats_min": 44,
+        "seats_max": 44,
+        "engines": "Rolls-Royce AE 3007",
+        "facts": [
+            "It exists because US pilot contracts limited how many 50-seat jets partner airlines could fly, so Embraer took six seats out of the ERJ 145."
+        ],
+        "family_comparison": "It's 1.4 m shorter than the ERJ 145.",
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/erj-140-2ebac22c.jpg",
+            "author": "Aeroprints.com",
+            "license": "CC BY-SA 3.0",
+            "page": "https://commons.wikimedia.org/wiki/File:N380SK_Embraer_ERJ_140_(7556431492).jpg"
+        }
+    },
+    {
+        "iata": [
             "ER4"
         ],
         "name": "Embraer ERJ 145",
         "short": "ERJ 145",
         "manufacturer": "Embraer",
+        "family": "ERJ family",
         "first_flight": "1995-08-11",
         "wingspan_m": 20.04,
         "length_m": 29.87,
@@ -1542,11 +2055,37 @@
     },
     {
         "iata": [
+            "FRJ"
+        ],
+        "name": "Fairchild Dornier 328JET",
+        "short": "328JET",
+        "manufacturer": "Fairchild Dornier",
+        "family": "Dornier 328 family",
+        "first_flight": "1998-01-20",
+        "wingspan_m": 20.98,
+        "length_m": 21.11,
+        "range_km": 2740,
+        "seats_min": 30,
+        "seats_max": 33,
+        "engines": "Pratt & Whitney Canada PW306B",
+        "facts": [
+            "The first one was a Dornier 328 turboprop prototype, converted to jet engines."
+        ],
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/328jet-c38f4976.jpg",
+            "author": "Ronnierob",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Dornier_328Jet_MG_7857.jpg"
+        }
+    },
+    {
+        "iata": [
             "100"
         ],
         "name": "Fokker 100",
         "short": "Fokker 100",
         "manufacturer": "Fokker",
+        "family": "Fokker 100 family",
         "first_flight": "1986-11-30",
         "wingspan_m": 28.08,
         "length_m": 35.53,
@@ -1562,6 +2101,81 @@
             "author": "Ken Fielding",
             "license": "CC BY-SA 3.0",
             "page": "https://commons.wikimedia.org/wiki/File:PH-MKH_Fokker_100(prototype)_Fokker_FAB_SEP88_(13753505603).jpg"
+        }
+    },
+    {
+        "iata": [
+            "F50"
+        ],
+        "name": "Fokker 50",
+        "short": "Fokker 50",
+        "manufacturer": "Fokker",
+        "first_flight": "1985-12-28",
+        "wingspan_m": 29.0,
+        "length_m": 25.25,
+        "range_km": 1667,
+        "seats_min": 46,
+        "seats_max": 56,
+        "engines": "Pratt & Whitney Canada PW125B or PW127B",
+        "facts": [
+            "It was developed from the 1950s Fokker F27 Friendship, with twice as many cabin windows."
+        ],
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/fokker-50-b59bd641.jpg",
+            "author": "Blouw, Henk",
+            "license": "CC BY-SA 4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Fokker_50_Prototype_in_Company_Colours.jpg"
+        }
+    },
+    {
+        "iata": [
+            "F70"
+        ],
+        "name": "Fokker 70",
+        "short": "Fokker 70",
+        "manufacturer": "Fokker",
+        "family": "Fokker 100 family",
+        "first_flight": "1993-04-04",
+        "wingspan_m": 28.08,
+        "length_m": 30.91,
+        "range_km": 3410,
+        "seats_min": 72,
+        "seats_max": 85,
+        "engines": "Rolls-Royce Tay 620",
+        "facts": [
+            "King Willem-Alexander of the Netherlands flew KLM Cityhopper's Fokker 70s as a guest co-pilot for over 20 years, mostly unrecognised by passengers."
+        ],
+        "family_comparison": "The shortest member of the Fokker 100 family, 4.6 m shorter than the Fokker 100.",
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/fokker-70-788c9696.jpg",
+            "author": "Aero Icarus from Zürich, Switzerland",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Untitled_(Netherlands_Government)_Fokker_70;_PH-KBX@ZRH;08.02.1997_(6168965449).jpg"
+        }
+    },
+    {
+        "iata": [
+            "IL9",
+            "I93"
+        ],
+        "name": "Ilyushin Il-96-300",
+        "short": "Il-96-300",
+        "manufacturer": "Ilyushin",
+        "first_flight": "1988-09-28",
+        "wingspan_m": 60.12,
+        "length_m": 55.35,
+        "range_km": 10000,
+        "seats_min": 237,
+        "seats_max": 300,
+        "engines": "Aviadvigatel PS-90A",
+        "facts": [
+            "A specially fitted version, the Il-96-300PU, is the main aircraft of the Russian president."
+        ],
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/il-96-300-f1caaae0.jpg",
+            "author": "Md Shaifuzzaman Ayon",
+            "license": "CC BY-SA 4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:RA-96023_-_Ilyushin_IL-96-300_-_Rossiya_-_Special_Flight_Squadron_-_74393202023_-_VGHS.jpg"
         }
     },
     {
@@ -1590,7 +2204,87 @@
     },
     {
         "iata": [
-            "SF3"
+            "M80",
+            "M81",
+            "M82",
+            "M83",
+            "M88"
+        ],
+        "name": "McDonnell Douglas MD-80",
+        "short": "MD-80",
+        "manufacturer": "McDonnell Douglas",
+        "family": "MD-80 family",
+        "first_flight": "1979-10-18",
+        "wingspan_m": 32.82,
+        "length_m": 45.06,
+        "range_km": 4723,
+        "seats_min": 143,
+        "seats_max": 155,
+        "engines": "Pratt & Whitney JT8D-200",
+        "facts": [
+            "It started life as the DC-9 Super 80, and crews nicknamed it the “Mad Dog”."
+        ],
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/md-80-058b3e46.jpg",
+            "author": "Aero Icarus from Zürich, Switzerland",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:243aa_-_Untitled_MD-82,_HB-INW@ZRH,18.06.2003_-_Flickr_-_Aero_Icarus.jpg"
+        }
+    },
+    {
+        "iata": [
+            "M87"
+        ],
+        "name": "McDonnell Douglas MD-87",
+        "short": "MD-87",
+        "manufacturer": "McDonnell Douglas",
+        "family": "MD-80 family",
+        "first_flight": "1986-12-04",
+        "wingspan_m": 32.82,
+        "length_m": 39.75,
+        "range_km": 4445,
+        "seats_min": 117,
+        "seats_max": 130,
+        "engines": "Pratt & Whitney JT8D-200",
+        "facts": [
+            "Converted MD-87s now fight wildfires in the US, dropping retardant with their landing gear down to keep their speed low."
+        ],
+        "family_comparison": "The shortest member of the MD-80 family, 5.3 m shorter than the MD-80.",
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/md-87-d77c78a3.jpg",
+            "author": "Martin Oertle",
+            "license": "CC BY 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Untitled_McDonnell_Douglas_MD-87_(DC-9-87)_N168CF_(21880668418).jpg"
+        }
+    },
+    {
+        "iata": [
+            "S20"
+        ],
+        "name": "Saab 2000",
+        "short": "Saab 2000",
+        "manufacturer": "Saab",
+        "first_flight": "1992-03-26",
+        "wingspan_m": 24.76,
+        "length_m": 27.28,
+        "range_km": 2869,
+        "seats_min": 50,
+        "seats_max": 58,
+        "engines": "Rolls-Royce AE 2100",
+        "facts": [
+            "Crossair, its biggest customer, nicknamed it the “Concordino”: it cruises at up to 685 km/h, nearly as fast as a regional jet."
+        ],
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/saab-2000-99943729.jpg",
+            "author": "Bene Riobó",
+            "license": "CC BY-SA 4.0",
+            "page": "https://commons.wikimedia.org/wiki/File:SE-LRA_Saab_2000_VBY_05.jpg"
+        }
+    },
+    {
+        "iata": [
+            "SF3",
+            "SFB"
         ],
         "name": "Saab 340",
         "short": "Saab 340",
@@ -1634,6 +2328,30 @@
             "author": "Oleg V. Belyakov - AirTeamImages",
             "license": "CC BY-SA 3.0",
             "page": "https://commons.wikimedia.org/wiki/File:Sukhoi_Superjet_100-95,_Sukhoi_AN1674954.jpg"
+        }
+    },
+    {
+        "iata": [
+            "T20"
+        ],
+        "name": "Tupolev Tu-204",
+        "short": "Tu-204",
+        "manufacturer": "Tupolev",
+        "first_flight": "1989-01-02",
+        "wingspan_m": 41.8,
+        "length_m": 46.14,
+        "range_km": 4300,
+        "seats_min": 172,
+        "seats_max": 210,
+        "engines": "Aviadvigatel PS-90A",
+        "facts": [
+            "Designed as the Soviet answer to the Boeing 757, it is close to it in size, range and layout."
+        ],
+        "photo": {
+            "url": "https://bridouille.github.io/flight-manager/v2/img/aircraft/tu-204-0f50071e.jpg",
+            "author": "Anna Zvereva from Tallinn, Estonia",
+            "license": "CC BY-SA 2.0",
+            "page": "https://commons.wikimedia.org/wiki/File:Red_Wings,_RA-64043,_Tupolev_Tu-204-100_(16270516567).jpg"
         }
     }
 ]
